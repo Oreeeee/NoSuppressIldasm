@@ -4,7 +4,6 @@
     <Identity Id="Oreeeee.NoSuppressIldasm.6a10f947-62dc-44a0-a2d2-a3982a28613a" Version="1.0" Language="en-US" Publisher="Oreeeee" />
     <DisplayName>Oreeeee.NoSuppressIldasm</DisplayName>
     <Description>Makes the Visual Studio's C# decompiler ignore the SuppressIldasm attribute</Description>
-    <License>MIT</License>
   </Metadata>
   <Installation>
     <InstallationTarget Id="Microsoft.VisualStudio.Community" Version="[17.14, )">
