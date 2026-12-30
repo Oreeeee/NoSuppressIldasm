@@ -12,7 +12,7 @@ Most decompilers already allow you to ignore this attribute. ILDasm doesn't even
 Download the .vsix from the Releases tab, install it into Visual Studio.
 
 ## Warning!
-This extension abuses the VS extension system by patching a private method. This can break across VS versions!
+This extension abuses the VS extension system by patching a private method using [Harmony](https://github.com/pardeike/Harmony). This can break across VS versions!
 
 ## License
 MIT
